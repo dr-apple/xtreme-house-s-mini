@@ -17,7 +17,9 @@
 | WLAN-Reset | fünfmal kurz neu gestartet: nur WLAN-Daten gelöscht (per Reset-Leitung) | OK | – |
 | Rückweg | andere Firmware per WLAN zurückgespielt | OK | – |
 | Home Assistant | 16 Entitäten über MQTT-Discovery, Raum übernommen | – | OK |
+| Home Assistant | Integration 0.1.57 erkennt das Modul, Firmware-Entität mit Release 0.1.0 | – | OK |
+| Zeitschaltuhr | Schaltzeit per MQTT gesetzt, Relais schaltet zur Minute | – | OK |
 
 Tastenmuster und WLAN-Auswahl prüfen zusätzlich `test/test_logic.cpp` (21 Prüfungen) und `test/test_wifi.cpp` (17 Prüfungen) am Rechner.
 
-Noch offen: echter Taster am Gehäuse, Wandschalter an S1/S2, angeschlossene Last, WLAN-Reset durch echtes Aus- und Einschalten, Webinstaller, Umstieg von Tasmota. Zeitschaltuhr, Ventil-Abschaltung und Sicherung sind mit gleichem Code am [xtreme house 1L](https://github.com/dr-apple/xtreme-house-1l/blob/main/docs/testmatrix.md) geprüft, hier noch nicht.
+Noch offen: echter Taster am Gehäuse, Wandschalter an S1/S2, angeschlossene Last, WLAN-Reset durch echtes Aus- und Einschalten, Webinstaller, Umstieg von Tasmota. Auch das Update aus Home Assistant ist noch offen, dafür fehlt eine neuere Version. Ventil-Abschaltung und Sicherung sind mit gleichem Code am [xtreme house 1L](https://github.com/dr-apple/xtreme-house-1l/blob/main/docs/testmatrix.md) geprüft, hier noch nicht.
