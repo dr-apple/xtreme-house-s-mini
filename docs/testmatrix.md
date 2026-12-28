@@ -13,7 +13,7 @@
 | Taster | kurzer Druck schaltet um (simuliert) | OK | – |
 | Update | Release über sich selbst, Einstellungen bleiben | OK | OK, zweimal |
 | Update | falsche Prüfsumme und ungepackte Datei abgelehnt | OK | – |
-| Update-Prüfung | GitHub antwortet, Gerät läuft weiter | OK | – |
+| Update-Prüfung | GitHub antwortet, Gerät läuft weiter. Etwa 8 s lang beantwortet die Weboberfläche nichts | OK | OK, findet Release 0.1.0 |
 | WLAN-Reset | fünfmal kurz neu gestartet: nur WLAN-Daten gelöscht (per Reset-Leitung) | OK | – |
 | Rückweg | andere Firmware per WLAN zurückgespielt | OK | – |
 | Home Assistant | 16 Entitäten über MQTT-Discovery, Raum übernommen | – | OK |
