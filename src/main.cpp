@@ -218,7 +218,21 @@ static void saveNet() {
   EEPROM.commit();
 }
 
+// Allererster Start: Der Speicherbereich enthält noch Reste der vorherigen Firmware. Alles verwerfen und sofort anlegen,
+// sonst gilt ein zufälliges Byte als gesetztes Passwort und niemand kommt mehr auf das Gerät
+static void initStorage() {
+  uint32_t set, nw;
+  EEPROM.get(SET_OFF, set);
+  EEPROM.get(NET_OFF, nw);
+  if (set == SET_MAGIC || nw == NET_MAGIC) return;
+  for (int k = 0; k < EEPROM_SIZE; k++) EEPROM.write(k, 0xFF);
+  loadDefaults(cfg);
+  EEPROM.put(SET_OFF, cfg);
+  EEPROM.commit();
+}
+
 static void loadAll() {
+  initStorage();
   EEPROM.get(SET_OFF, cfg);
   if (cfg.magic != SET_MAGIC) loadDefaults(cfg);
   sanitize(cfg);
