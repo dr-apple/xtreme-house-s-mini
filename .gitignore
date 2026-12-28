@@ -4,4 +4,4 @@ src/secrets.h
 .pio/
 .vscode/
 *.bin
-!docs/firmware/xhsm.bin
+!docs/firmware/xhsm.factory.bin
