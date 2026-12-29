@@ -22,4 +22,6 @@
 
 Tastenmuster und WLAN-Auswahl prüfen zusätzlich `test/test_logic.cpp` (21 Prüfungen) und `test/test_wifi.cpp` (17 Prüfungen) am Rechner.
 
+**29.12.2026:** Das Testgerät ist defekt, die Ursache ist nicht geklärt. Die offenen Fälle bleiben deshalb vorerst ungeprüft.
+
 Noch offen: echter Taster am Gehäuse, Wandschalter an S1/S2, angeschlossene Last, WLAN-Reset durch echtes Aus- und Einschalten, Webinstaller, Umstieg von Tasmota. Auch das Update aus Home Assistant ist noch offen, dafür fehlt eine neuere Version. Ventil-Abschaltung und Sicherung sind mit gleichem Code am [xtreme house 1L](https://github.com/dr-apple/xtreme-house-1l/blob/main/docs/testmatrix.md) geprüft, hier noch nicht.
