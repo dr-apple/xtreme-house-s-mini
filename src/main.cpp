@@ -34,7 +34,7 @@
 #define MQTT_PASS ""
 #endif
 
-#define FW_VERSION "0.1.0"
+#define FW_VERSION "0.1.1"
 #define UPD_REPO "dr-apple/xtreme-house-s-mini"
 #define FW_USER_AGENT "xhsm-firmware"
 // Größerer Stapel für die Verschlüsselung, weil der Hardware-Timer für die Eingänge sie unterbricht
